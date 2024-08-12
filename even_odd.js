@@ -5,7 +5,7 @@ const NUMBERS = [1, 2, 3, 4, 5];
 /*
 Write a function that takes an array of numbers and returns an object with two keys: "even" for list of even numbers and "odd" for list odd numbers from given numbers array.
 Call the function and log the value returned by your function.
-Note: `NUMBERS` can be an array with any numbers. Please do not change the `NUMBERS`.
+Note: `NUMBERS` can be an array with any numbers. Please do not change the `NUMBERS` variable.
 
 Example 1:
 Input: NUMBERS = [1, 2, 3, 4, 5]

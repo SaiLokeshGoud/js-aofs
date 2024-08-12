@@ -5,7 +5,7 @@ const NUMBERS = [1, 2, 3, 2, 1];
 /*
 Write a function that takes an array of numbers and returns a categorised and sorted array.
 Call the function and log the value returned by your function.
-Note: `NUMBERS` can an array with any numbers. Please do not change the `NUMBERS`.
+Note: `NUMBERS` can an array with any numbers. Please do not change the `NUMBERS` variable.
 
 Example 1:
 Input: NUMBERS = [1, 2, 3, 2, 1]
