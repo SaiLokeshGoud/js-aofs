@@ -14,13 +14,17 @@ Output: "How are you?"
 
 Example 2:
 Input: TEXT = "We   are  learning. "
-Output: "We are learning. "
+Output: "We are learning."
 
 Example 3:
 Input: TEXT = "Cool, isn't it?"
 Output: "Cool, isn't it?"
 
 Example 4:
+Input: TEXT = " See you there!     "
+Output: "See you there!"
+
+Example 5:
 Input: TEXT = "Unchanged"
 Output: "Unchanged"
 */
