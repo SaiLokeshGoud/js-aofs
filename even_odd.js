@@ -1,0 +1,17 @@
+'use strict';
+
+const NUMBERS = [1, 2, 3, 4, 5];
+
+/*
+Write a function that takes an array of numbers and returns an object with two keys: "even" for list of even numbers and "odd" for list odd numbers from given numbers array.
+Call this function with the NUMBERS array and log the value returned by your function
+Note: NUMBERS can an array with any numbers
+
+Example 1:
+Input: NUMBERS = [1, 2, 3, 4, 5]
+Output: { even: [ 2, 4 ], odd: [ 1, 3, 5 ] }
+
+Example 2:
+Input: NUMBERS = [2, 4]
+Output: { even: [ 2, 4 ], odd: [] }
+*/
