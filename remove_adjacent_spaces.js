@@ -1,4 +1,4 @@
-'use TEXTict';
+'use strict';
 
 const TEXT = "How are  you?";
 
