@@ -32,31 +32,31 @@ Output: "Unchanged"
 
 
 function avoidExtraSpaces() {
-    let result = '';
+    let output = '';
     let extraSpace = false;
 
     for (let i = 0; i < TEXT.length; i++) {
         let currentChar = TEXT[i];
 
         if (currentChar !== ' ') {
-            result += currentChar;
+            output += currentChar;
             extraSpace = true;  
         } else if (extraSpace) {
             
-            result += ' ';
+            output += ' ';
             extraSpace = false;
         }
     }
 
-    if (result[result.length - 1] === ' ') { 
-        let newResult = '';
-        for (let j = 0; j < result.length - 1; j++) {
-            newResult += result[j];
+    if (output[output.length - 1] === ' ') { 
+        let newoutput = '';
+        for (let j = 0; j < output.length - 1; j++) {
+            newoutput += output[j];
         }
-        result = newResult;
+        output = newoutput;
     }
 
-    console.log(result);
+    console.log(output);
 }
 
 avoidExtraSpaces();
