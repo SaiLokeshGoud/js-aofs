@@ -20,3 +20,13 @@ Example 2:
 Input: OBJECT = {}
 Output: []
 */
+
+function entries(obj) {
+    let entrie = [];
+    for (let key of Object.keys(obj)) {
+        entrie.push([key, obj[key]]);
+    }
+    return console.log(entrie);
+}
+
+entries(OBJECT);
