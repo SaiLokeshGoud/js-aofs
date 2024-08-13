@@ -38,12 +38,12 @@ function categorise() {
         }
     }
 
-    for (let size = 0; size < NUMBERS.length; size++) {
-        if (NUMBERS[size] === NUMBERS[size + 1]) {
-            tempArr.push(NUMBERS[size]);
+    for (let length = 0; length < NUMBERS.length; length++) {
+        if (NUMBERS[length] === NUMBERS[length + 1]) {
+            tempArr.push(NUMBERS[length]);
         }
         else {
-            tempArr.push(NUMBERS[size]);
+            tempArr.push(NUMBERS[length]);
             categorisedArray.push(tempArr)
             tempArr = [];
         }
