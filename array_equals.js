@@ -23,4 +23,8 @@ Output: false
 Example 4:
 Input: array1=[5, 10, ['a', 'b', 'c']], array2=[5, 10, ['a', 'b', 'c']]
 Output: true
+
+Example 5:
+Input: array1=[5, 10, ['a', 'b', 'c']], array2=[5, 10]
+Output: false
 */
