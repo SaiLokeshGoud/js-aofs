@@ -38,7 +38,7 @@ function compareValuesOfObjects(objectA, objectB) {
     for (let key of objectAKeys) {
         const innerobjA = objectA[key];
         const innerobjB = objectB[key];
-        if (typeof innerobjA === 'object' && typeof innerobjB === 'object') {
+        if (typeof innerobjA === 'object' && typeof innerobjB === 'object' && innerobjA !== null && innerobjB !== null) {
             if (!compareValuesOfObjects(innerobjA, innerobjB)) {
                 return false;
             }
