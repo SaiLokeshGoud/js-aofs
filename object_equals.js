@@ -39,7 +39,7 @@ function compareValuesOfObjects(objectA, objectB) {
         const innerobjA = objectA[key];
         const innerobjB = objectB[key];
         if (typeof innerobjA === 'object' && typeof innerobjB === 'object' && innerobjA !== null && innerobjB !== null) {
-            if (!compareValuesOfObjects(innerobjA, innerobjB)) {
+            if (compareValuesOfObjects(innerobjA, innerobjB) === false) {
                 return false;
             }
         } 
