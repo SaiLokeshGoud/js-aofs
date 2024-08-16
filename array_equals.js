@@ -28,25 +28,3 @@ Example 5:
 Input: ARRAY_1=[5, 10, ['a', 'b', 'c']], ARRAY_2=[5, 10]
 Output: false
 */
-
-let areSame = (ARRAY_1.length === ARRAY_2.length) ? true : false;
-
-if (ARRAY_1.length == ARRAY_2.length) {
-
-    for (let index1 = 0; index1 < ARRAY_1; index1++) {
-
-        for (let index2 = 0; index2 < ARRAY_2; index2++) {
-
-            if (ARRAY_1[index1] !== ARRAY_2[index2]) {
-
-                areSame = false;
-
-            }
-
-        }
-
-    }
-
-}
-
-console.log(areSame);
