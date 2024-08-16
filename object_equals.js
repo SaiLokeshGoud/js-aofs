@@ -28,3 +28,20 @@ Example 5:
 Input: OBJECT_1 = {page: 10, chapter: 'Building webpages'}, OBJECT_2 = {name: 'Ravi', age: 21, address: {pincode: 123456, location: 'Hyderabad'}}
 Output: false
 */
+
+function compareOBJECT_Objects(OBJECT_A, OBJECT_B) {
+
+    const OBJECT_A_Keys = Object.keys(OBJECT_A);
+    const OBJECT_B_Keys = Object.keys(OBJECT_B);
+    let areEqual = (OBJECT_A_Keys.length === OBJECT_B_Keys.length) ? true : false;
+    if (areEqual === true) {
+        for (let key of OBJECT_A_Keys) {
+            if (OBJECT_A[key] !== OBJECT_B[key]) {
+                areEqual = false;
+            }
+        }
+    }
+    console.log(areEqual);
+}
+
+compareOBJECT_Objects(OBJECT_1, OBJECT_2);
