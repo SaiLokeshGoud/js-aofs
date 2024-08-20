@@ -48,6 +48,7 @@ function arraysAreEqualOrNot(arrayA, arrayB) {
         }
         return true;
     }
+    return true;
 }
 
 const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
