@@ -30,22 +30,25 @@ Output: false
 */
 
 function compareValuesOfObjects(objectA, objectB) {
-    const objectAKeys = Object.keys(objectA);
-    const objectBKeys = Object.keys(objectB);
-    if (objectAKeys.length !== objectBKeys.length) {
-        return false;
-    }
-    for (let key of objectAKeys) {
-        const innerobjA = objectA[key];
-        const innerobjB = objectB[key];
-        if (typeof innerobjA === 'object' && typeof innerobjB === 'object' && innerobjA !== null && innerobjB !== null) {
-            if (compareValuesOfObjects(innerobjA, innerobjB) === false) {
-                return false;
-            }
-        } 
-        else if (innerobjA !== innerobjB) {
+    if (objectA !== null && objectB !== null){
+        const objectAKeys = Object.keys(objectA);
+        const objectBKeys = Object.keys(objectB);
+        if (objectAKeys.length !== objectBKeys.length) {
             return false;
         }
+        for (let key of objectAKeys) {
+            const innerobjA = objectA[key];
+            const innerobjB = objectB[key];
+            if (typeof innerobjA === 'object' && typeof innerobjB === 'object' && innerobjA !== null && innerobjB !== null) {
+                if (compareValuesOfObjects(innerobjA, innerobjB) === false) {
+                    return false;
+                }
+            }
+            else if (innerobjA !== innerobjB) {
+                return false;
+            }
+        }
+        return true;
     }
     return true;
 }

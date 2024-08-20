@@ -29,26 +29,28 @@ Input: ARRAY_1=[5, 10, ['a', 'b', 'c']], ARRAY_2=[5, 10]
 Output: false
 */
 function arraysAreEqualOrNot(arrayA, arrayB) {
-    if (arrayA.length !== arrayB.length) {
-        return false;
-    }
-
-    for (let index = 0; index < arrayA.length; index++) {
-        const innerarrayA = arrayA[index];
-        const innerarrayB = arrayB[index];
-
-        if (Array.isArray(innerarrayA) && Array.isArray(innerarrayB)) {
-            if (arraysAreEqualOrNot(innerarrayA, innerarrayB)===false) {
-                return false;
-            }
-        } 
-        else if (innerarrayA !== innerarrayB) {
+    if(arrayA !==null&&arrayB!==null){
+        if (arrayA.length !== arrayB.length) {
             return false;
         }
+        for (let index = 0; index < arrayA.length; index++) {
+            const innerarrayA = arrayA[index];
+            const innerarrayB = arrayB[index];
+            
+            if (Array.isArray(innerarrayA) && Array.isArray(innerarrayB)) {
+                if (arraysAreEqualOrNot(innerarrayA, innerarrayB)===false) {
+                    return false;
+                }
+            } 
+            else if (innerarrayA !== innerarrayB) {
+                return false;
+            }
+        }
+        
+        return true;
     }
-
     return true;
 }
-
+    
 const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 console.log(result);
