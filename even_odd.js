@@ -1,6 +1,6 @@
 'use strict';
 
-const NUMBERS = [-1, -2, -3, -4, -5, -6];
+const NUMBERS = [1, 2, 3, 4, 5, 6];
 
 /*
 Write a function that takes an array of numbers and returns an object with two keys: "even" for list of even numbers and "odd" for list odd numbers from given numbers array.
@@ -17,6 +17,11 @@ Output: { even: [ 2, 4 ], odd: [] }
 */
 
 
+const numbers = {
+    even: [],
+    odd: []
+};
+
 const toSeparateEvenOdd = (numArray) => {
     for (let index = 0; index < numArray.length; index++) {
         if (numArray[index] % 2 === 0) {
@@ -29,8 +34,4 @@ const toSeparateEvenOdd = (numArray) => {
     return console.log(numbers);
 }
 
-const numbers = {
-    even: [],
-    odd: []
-};
 toSeparateEvenOdd(NUMBERS);

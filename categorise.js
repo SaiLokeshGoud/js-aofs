@@ -25,7 +25,19 @@ Output: [[-2], [-1, -1], [1, 1], [2]]
 */
 
 
-const categorise=(numbersArray)=> {
+const categorisedArray = [];
+let tempArr = [];
+for (let present = 0; present < NUMBERS.length; present++) {
+    for (let next = 0; next < NUMBERS.length - present - 1; next++) {
+        if (NUMBERS[next] > NUMBERS[next + 1]) {
+            const copy = NUMBERS[next];
+            NUMBERS[next] = NUMBERS[next + 1];
+            NUMBERS[next + 1] = copy;
+        }
+    }
+}
+
+const categorise = (numbersArray) => {
 
     for (let length = 0; length < numbersArray.length; length++) {
         if (numbersArray[length] === numbersArray[length + 1]) {
@@ -40,15 +52,4 @@ const categorise=(numbersArray)=> {
     console.log(categorisedArray);
 }
 
-const categorisedArray = [];
-let tempArr = [];
-for (let present = 0; present < NUMBERS.length; present++) {
-    for (let next = 0; next < NUMBERS.length - present - 1; next++) {
-        if (NUMBERS[next] > NUMBERS[next + 1]) {
-            const copy = NUMBERS[next];
-            NUMBERS[next] = NUMBERS[next + 1];
-            NUMBERS[next + 1] = copy;
-        }
-    }
-}
 categorise(NUMBERS);

@@ -31,12 +31,12 @@ Output: "Unchanged"
 
 
 
-function avoidExtraSpaces() {
+const avoidExtraSpaces=(text)=> {
     let output = '';
     let extraSpace = false;
 
-    for (let i = 0; i < TEXT.length; i++) {
-        let currentChar = TEXT[i];
+    for (let i = 0; i < text.length; i++) {
+        let currentChar = text[i];
 
         if (currentChar !== ' ') {
             output += currentChar;
@@ -59,4 +59,4 @@ function avoidExtraSpaces() {
     console.log(output);
 }
 
-avoidExtraSpaces();
+avoidExtraSpaces(TEXT);
