@@ -35,7 +35,7 @@ const avoidExtraSpaces = (text) => {
     let output = '';
     let extraSpace = false;
     for (let i = 0; i < text.length; i++) {
-        let currentChar = text[i];
+        const currentChar = text[i];
         if (currentChar !== ' ') {
             output += currentChar;
             extraSpace = true;
