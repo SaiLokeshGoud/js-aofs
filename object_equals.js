@@ -31,7 +31,7 @@ Output: false
 
 const compareValuesOfObjects = (objectA, objectB) => {
 
-    for (let key in objectA) {
+    for (const key in objectA) {
         if (typeof objectA[key] === 'object' && typeof objectB[key] === 'object' && objectA[key] !== null && objectB[key] !== null) {
             if (compareValuesOfObjects(objectA[key], objectB[key]) === false) {
                 return false;
