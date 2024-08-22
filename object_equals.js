@@ -30,7 +30,7 @@ Output: false
 */
 
 function compareValuesOfObjects(objectA, objectB) {
-    if (objectA !== null && objectB !== null){
+    if (objectA !== null && objectB !== null) {
         const objectAKeys = Object.keys(objectA);
         const objectBKeys = Object.keys(objectB);
         if (objectAKeys.length !== objectBKeys.length) {

@@ -1,6 +1,6 @@
 'use strict';
 
-const OBJECT = {name: 'Raju'};
+const OBJECT = { name: 'Raju' };
 
 /*
 Write a function that implements Object.entries().
