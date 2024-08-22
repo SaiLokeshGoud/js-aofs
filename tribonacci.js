@@ -21,23 +21,17 @@ Input: ENDING_RANGE = 100
 Output: [0, 0, 1, 1, 2, 4, 7, 13, 24, 44, 81]
 */
 
-const firstNumber = 0;
-const secondNumber = 0;
-const thirdNumber = 1;
 const tribonacciArray = [];
 
 const tribonacciFunction = (endingRange, firstNum, secondNum, thirdNum) => {
     if (firstNum <= endingRange) {
         tribonacciArray.push(firstNum);
-        const previousNumber = firstNum;
-        firstNum = secondNum;
-        secondNum = thirdNum;
-        thirdNum = firstNum + secondNum + previousNumber;
+         const nextNum = firstNum + secondNum + thirdNum;
 
-        tribonacciFunction(endingRange, firstNum, secondNum, thirdNum);
+        tribonacciFunction(endingRange, secondNum, thirdNum, nextNum);
 
     }
 };
 
-tribonacciFunction(ENDING_RANGE, firstNumber, secondNumber, thirdNumber);
+tribonacciFunction(ENDING_RANGE, 0, 0, 1);
 console.log(tribonacciArray);
