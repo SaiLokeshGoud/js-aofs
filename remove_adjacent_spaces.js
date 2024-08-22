@@ -34,8 +34,8 @@ Output: "Unchanged"
 const avoidExtraSpaces = (text) => {
     let output = '';
     let extraSpace = false;
-    for (let i = 0; i < text.length; i++) {
-        const currentChar = text[i];
+    for (let index = 0; index < text.length; index++) {
+        const currentChar = text[index];
         if (currentChar !== ' ') {
             output += currentChar;
             extraSpace = true;
@@ -51,8 +51,8 @@ let output = avoidExtraSpaces(TEXT);
 
 if (output[output.length - 1] === ' ') {
     let newoutput = '';
-    for (let j = 0; j < output.length - 1; j++) {
-        newoutput += output[j];
+    for (let index = 0; index < output.length - 1; index++) {
+        newoutput += output[index];
     }
     output = newoutput;
 }
