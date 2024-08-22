@@ -29,29 +29,26 @@ Input: OBJECT_1 = {page: 10, chapter: 'Building webpages'}, OBJECT_2 = {name: 'R
 Output: false
 */
 
-function compareValuesOfObjects(objectA, objectB) {
-    if (objectA !== null && objectB !== null) {
-        const objectAKeys = Object.keys(objectA);
-        const objectBKeys = Object.keys(objectB);
-        if (objectAKeys.length !== objectBKeys.length) {
-            return false;
-        }
-        for (let key of objectAKeys) {
-            const innerobjA = objectA[key];
-            const innerobjB = objectB[key];
-            if (typeof innerobjA === 'object' && typeof innerobjB === 'object' && innerobjA !== null && innerobjB !== null) {
-                if (compareValuesOfObjects(innerobjA, innerobjB) === false) {
-                    return false;
-                }
-            }
-            else if (innerobjA !== innerobjB) {
+const compareValuesOfObjects = (objectA, objectB) => {
+
+    for (let key in objectA) {
+        if (typeof objectA[key] === 'object' && typeof objectB[key] === 'object' && objectA[key] !== null && objectB[key] !== null) {
+            if (compareValuesOfObjects(objectA[key], objectB[key]) === false) {
                 return false;
             }
         }
-        return true;
+        else if (objectA[key] !== objectB[key]) {
+            return false;
+        }
     }
     return true;
-}
+};
 
-const result = compareValuesOfObjects(OBJECT_1, OBJECT_2);
+let result = true;
+if (OBJECT_1 !== null && OBJECT_2 !== null) {
+    if (OBJECT_1.length !== OBJECT_2.length) {
+        result = false;
+    }
+    result = compareValuesOfObjects(OBJECT_1, OBJECT_2);
+}
 console.log(result); 
