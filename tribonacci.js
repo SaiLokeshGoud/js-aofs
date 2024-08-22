@@ -21,9 +21,9 @@ Input: ENDING_RANGE = 100
 Output: [0, 0, 1, 1, 2, 4, 7, 13, 24, 44, 81]
 */
 
-let firstNumber = 0;
-let secondNumber = 0;
-let thirdNumber = 1;
+const firstNumber = 0;
+const secondNumber = 0;
+const thirdNumber = 1;
 const tribonacciArray = [];
 
 const tribonacciFunction = (endingRange, firstNum, secondNum, thirdNum) => {
