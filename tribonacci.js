@@ -21,6 +21,10 @@ Input: ENDING_RANGE = 100
 Output: [0, 0, 1, 1, 2, 4, 7, 13, 24, 44, 81]
 */
 
+let firstNumber = 0;
+let secondNumber = 0;
+let thirdNumber = 1;
+const tribonacciArray = [];
 
 function tribonacciFunction() {
     if (ENDING_RANGE >= 0) {
@@ -35,9 +39,5 @@ function tribonacciFunction() {
     }
 }
 
-let firstNumber = 0;
-let secondNumber = 0;
-let thirdNumber = 1;
-const tribonacciArray = [];
 tribonacciFunction();
 console.log(tribonacciArray);
