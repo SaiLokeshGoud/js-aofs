@@ -32,6 +32,6 @@ const toSeparateEvenOdd = (numArray) => {
         }
     }
     return console.log(numbers);
-}
+};
 
 toSeparateEvenOdd(NUMBERS);

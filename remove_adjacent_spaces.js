@@ -31,32 +31,30 @@ Output: "Unchanged"
 
 
 
-const avoidExtraSpaces=(text)=> {
+const avoidExtraSpaces = (text) => {
     let output = '';
     let extraSpace = false;
-
     for (let i = 0; i < text.length; i++) {
         let currentChar = text[i];
-
         if (currentChar !== ' ') {
             output += currentChar;
-            extraSpace = true;  
+            extraSpace = true;
         } else if (extraSpace) {
-            
             output += ' ';
             extraSpace = false;
         }
     }
+    return output;
+};
 
-    if (output[output.length - 1] === ' ') { 
-        let newoutput = '';
-        for (let j = 0; j < output.length - 1; j++) {
-            newoutput += output[j];
-        }
-        output = newoutput;
+let output = avoidExtraSpaces(TEXT);
+
+if (output[output.length - 1] === ' ') {
+    let newoutput = '';
+    for (let j = 0; j < output.length - 1; j++) {
+        newoutput += output[j];
     }
-
-    console.log(output);
+    output = newoutput;
 }
 
-avoidExtraSpaces(TEXT);
+console.log(output);

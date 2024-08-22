@@ -27,6 +27,6 @@ const entries=(obj) => {
         entrie.push([key, obj[key]]);
     }
     return console.log(entrie);
-}
+};
 
 entries(OBJECT);
