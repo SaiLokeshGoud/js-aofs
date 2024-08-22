@@ -32,8 +32,9 @@ Output: false
 const arraysAreEqualOrNot = (arrayA, arrayB) => {
     for (let index = 0; index < arrayA.length; index++) {
         if (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])) {
-            if (arraysAreEqualOrNot(arrayA[index], arrayB[index]) === false)
+            if (arraysAreEqualOrNot(arrayA[index], arrayB[index]) === false) {
                 return false;
+            }
         }
         else if (arrayA[index] !== arrayB[index])
             return false;
@@ -44,10 +45,7 @@ let result = true;
 if (ARRAY_1 === null && ARRAY_2 === null) {
     result = true;
 }
-else if (ARRAY_1 === null || ARRAY_2 === null) {
-    result = false;
-}
-else if (ARRAY_1.length !== ARRAY_2.length) {
+else if (ARRAY_1 === null || ARRAY_2 === null || ARRAY_1.length !== ARRAY_2.length) {
     result = false;
 }
 else {
