@@ -26,18 +26,18 @@ let secondNumber = 0;
 let thirdNumber = 1;
 const tribonacciArray = [];
 
-function tribonacciFunction() {
-    if (ENDING_RANGE >= 0) {
-        tribonacciArray.push(firstNumber);
-    }
-    const previousNumber = firstNumber;
-    firstNumber = secondNumber;
-    secondNumber = thirdNumber;
-    thirdNumber = firstNumber + secondNumber + previousNumber;
-    if (firstNumber <= ENDING_RANGE) {
-        tribonacciFunction();
-    }
-}
+const tribonacciFunction = (endingRange, firstNum, secondNum, thirdNum) => {
+    if (firstNum <= endingRange) {
+        tribonacciArray.push(firstNum);
+        const previousNumber = firstNum;
+        firstNum = secondNum;
+        secondNum = thirdNum;
+        thirdNum = firstNum + secondNum + previousNumber;
 
-tribonacciFunction();
+        tribonacciFunction(endingRange, firstNum, secondNum, thirdNum);
+
+    }
+};
+
+tribonacciFunction(ENDING_RANGE, firstNumber, secondNumber, thirdNumber);
 console.log(tribonacciArray);
