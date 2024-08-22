@@ -31,7 +31,7 @@ Output: false
 
 const arraysAreEqualOrNot = (arrayA, arrayB) => {
     for (let index = 0; index < arrayA.length; index++) {
-        if (ARRAY_1 === null || ARRAY_2 === null || ARRAY_1.length !== ARRAY_2.length) {
+        if ( ARRAY_1.length !== ARRAY_2.length) {
             return false;
         }
         if (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])) {
