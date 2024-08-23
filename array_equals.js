@@ -1,6 +1,6 @@
 'use strict';
 
-const ARRAY_1 = undefined;
+const ARRAY_1 = [];
 const ARRAY_2 = [];
 
 /*
