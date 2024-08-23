@@ -30,22 +30,18 @@ Output: false
 */
 
 const arraysAreEqualOrNot = (arrayA, arrayB) => {
-  if (!arrayA && !arrayB) {
-    return true;
-  }
-  if (arrayA.length !== arrayB.length || !arrayA || !arrayB) {
+  if (arrayA.length !== arrayB.length || !arrayA || !arrayB || arrayA === undefined || arrayB === undefined) {
     return false;
   }
   for (let index = 0; index < arrayA.length; index++) {
-    if (
-      (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])
-        ? !arraysAreEqualOrNot(arrayA[index], arrayB[index])
-        : arrayA[index] !== arrayB[index])
-    ) {
+    if ((Array.isArray(arrayA[index]) && Array.isArray(arrayB[index]) ? !arraysAreEqualOrNot(arrayA[index], arrayB[index]) : arrayA[index] !== arrayB[index])) {
       return false;
     }
   }
   return true;
 };
-const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
+let result = true;
+if (ARRAY_1 !== null && ARRAY_2 !== null) {
+  result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
+}
 console.log(result);
