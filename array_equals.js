@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = [];
-const ARRAY_2 = [];
+const ARRAY_1 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16]]]];
+const ARRAY_2 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16, [10, 20], ['hello', 'app'], ['hi', [125]]]]]];
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
@@ -34,11 +34,11 @@ const arraysAreEqualOrNot = (arrayA, arrayB) => {
     return false;
   }
   for (let index = 0; index < arrayA.length; index++) {
-    if (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])) {
-      if (!arraysAreEqualOrNot(arrayA[index], arrayB[index])) {
-        return false;
-      }
-    } else if (arrayA[index] !== arrayB[index]) {
+    if (
+      (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])
+        ? !arraysAreEqualOrNot(arrayA[index], arrayB[index])
+        : arrayA[index] !== arrayB[index])
+    ) {
       return false;
     }
   }
