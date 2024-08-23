@@ -1,10 +1,10 @@
 'use strict';
 
-const TEXT = "How are  you?";
+const TEXT = 'How are  you?';
 
 /*
 Write a function that takes the `TEXT` and returns the text with adjacent spaces removed.
-** Please do not use any TEXTing methods for this assignment ** 
+** Please do not use any TEXTing methods for this assignment **
 Call the function and log the value returned by your function.
 Note: Please do not change the `TEXT` variable.
 
@@ -32,29 +32,30 @@ Output: "Unchanged"
 
 
 const avoidExtraSpaces = (text) => {
-    let output = '';
-    let extraSpace = false;
-    for (let index = 0; index < text.length; index++) {
-        const currentChar = text[index];
-        if (currentChar !== ' ') {
-            output += currentChar;
-            extraSpace = true;
-        } else if (extraSpace) {
-            output += ' ';
-            extraSpace = false;
-        }
+  let output = '';
+  let extraSpace = false;
+  for (let index = 0; index < text.length; index++) {
+    const currentChar = text[index];
+    if (currentChar !== ' ') {
+      output += currentChar;
+      extraSpace = true;
+    } 
+    else if (extraSpace) {
+      output += ' ';
+      extraSpace = false;
     }
-    return output;
+  }
+  return output;
 };
 
 let output = avoidExtraSpaces(TEXT);
 
 if (output[output.length - 1] === ' ') {
-    let newoutput = '';
-    for (let index = 0; index < output.length - 1; index++) {
-        newoutput += output[index];
-    }
-    output = newoutput;
+  let newoutput = '';
+  for (let index = 0; index < output.length - 1; index++) {
+    newoutput += output[index];
+  }
+  output = newoutput;
 }
 
 console.log(output);

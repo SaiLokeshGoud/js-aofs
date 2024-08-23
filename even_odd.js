@@ -16,22 +16,21 @@ Input: NUMBERS = [2, 4]
 Output: { even: [ 2, 4 ], odd: [] }
 */
 
-
 const numbers = {
-    even: [],
-    odd: []
+  even: [],
+  odd: []
 };
 
 const toSeparateEvenOdd = (numArray) => {
-    for (let index = 0; index < numArray.length; index++) {
-        if (numArray[index] % 2 === 0) {
-            numbers.even.push(numArray[index]);
-        }
-        else {
-            numbers.odd.push(numArray[index]);
-        }
+  for (let index = 0; index < numArray.length; index++) {
+    if (numArray[index] % 2 === 0) {
+      numbers.even.push(numArray[index]);
     }
-    return console.log(numbers);
+    else {
+      numbers.odd.push(numArray[index]);
+    }
+  }
+  return console.log(numbers);
 };
 
 toSeparateEvenOdd(NUMBERS);

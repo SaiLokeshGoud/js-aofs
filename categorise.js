@@ -24,32 +24,33 @@ Input: NUMBERS = [1, -1, 2, -2, 1, -1]
 Output: [[-2], [-1, -1], [1, 1], [2]]
 */
 
-
 const categorisedArray = [];
 let tempArr = [];
 for (let present = 0; present < NUMBERS.length; present++) {
-    for (let next = 0; next < NUMBERS.length - present - 1; next++) {
-        if (NUMBERS[next] > NUMBERS[next + 1]) {
-            const copy = NUMBERS[next];
-            NUMBERS[next] = NUMBERS[next + 1];
-            NUMBERS[next + 1] = copy;
-        }
+  for (let next = 0; next < NUMBERS.length - present - 1; next++) {
+    if (NUMBERS[next] > NUMBERS[next + 1]) {
+      const copy = NUMBERS[next];
+      NUMBERS[next] = NUMBERS[next + 1];
+      NUMBERS[next + 1] = copy;
     }
+  }
 }
 
 const categorise = (numbersArray) => {
+  for (let length = 0; length < numbersArray.length; length++) {
 
-    for (let length = 0; length < numbersArray.length; length++) {
-        if (numbersArray[length] === numbersArray[length + 1]) {
-            tempArr.push(numbersArray[length]);
-        }
-        else {
-            tempArr.push(numbersArray[length]);
-            categorisedArray.push(tempArr)
-            tempArr = [];
-        }
+    if (numbersArray[length] === numbersArray[length + 1]) {
+      tempArr.push(numbersArray[length]);
+    }
+    else {
+      tempArr.push(numbersArray[length]);
+      categorisedArray.push(tempArr)
+      tempArr = [];
+    }
+
     }
     console.log(categorisedArray);
-}
+
+};
 
 categorise(NUMBERS);

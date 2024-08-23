@@ -4,7 +4,7 @@ const OBJECT = { name: 'Raju' };
 
 /*
 Write a function that implements Object.entries().
-** Please do not use Object.entries() for this assignment ** 
+** Please do not use Object.entries() for this assignment **
 Call the function and log the value returned by your function.
 Note: Please do not change the `OBJECT` variable.
 
@@ -21,12 +21,12 @@ Input: OBJECT = {}
 Output: []
 */
 
-const entries=(obj) => {
-    const entrie = [];
-    for (const key of Object.keys(obj)) {
-        entrie.push([key, obj[key]]);
-    }
-    return console.log(entrie);
+const entries = (obj) => {
+  const entrie = [];
+  for (const key of Object.keys(obj)) {
+    entrie.push([key, obj[key]]);
+  }
+  return console.log(entrie);
 };
 
 entries(OBJECT);

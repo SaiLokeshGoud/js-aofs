@@ -30,27 +30,26 @@ Output: false
 */
 
 const compareValuesOfObjects = (objectA, objectB) => {
-
-    for (const key in objectA) {
-        if (typeof objectA[key] === 'object' && typeof objectB[key] === 'object' && objectA[key] !== null && objectB[key] !== null) {
-            if (compareValuesOfObjects(objectA[key], objectB[key]) === false) {
-                return false;
-            }
-        }
-        else if (objectA[key] !== objectB[key]) {
-            return false;
-        }
+  for (const key in objectA) {
+    if (typeof objectA[key] === 'object' && typeof objectB[key] === 'object' && objectA[key] !== null && objectB[key] !== null) {
+      if (compareValuesOfObjects(objectA[key], objectB[key]) === false) {
+          return false;
+      }
     }
-    return true;
+    else if (objectA[key] !== objectB[key]) {
+      return false;
+    }
+  }
+  return true;
 };
 
 let result = true;
 if (OBJECT_1 !== null && OBJECT_2 !== null) {
-    if (Object.keys(OBJECT_1).length !== Object.keys(OBJECT_2).length) {
-        result = false;
-    }
-    else{
-        result = compareValuesOfObjects(OBJECT_1, OBJECT_2);
-    }
+  if (Object.keys(OBJECT_1).length !== Object.keys(OBJECT_2).length) {
+    result = false;
+  }
+  else{
+    result = compareValuesOfObjects(OBJECT_1, OBJECT_2);
+  }
 }
 console.log(result); 
