@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = [undefined];
-const ARRAY_2 = [];
+const ARRAY_1 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16, [10, 20], ['hello', 'app'], ['i', [123]]]]]];
+const ARRAY_2 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16, [10, 20], ['hello', 'app'], ['hi', [123]]]]]];
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
