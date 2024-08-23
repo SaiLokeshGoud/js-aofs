@@ -29,8 +29,6 @@ Input: TEXT = "Unchanged"
 Output: "Unchanged"
 */
 
-
-
 const avoidExtraSpaces = (text) => {
   let output = '';
   let extraSpace = false;
@@ -39,8 +37,7 @@ const avoidExtraSpaces = (text) => {
     if (currentChar !== ' ') {
       output += currentChar;
       extraSpace = true;
-    } 
-    else if (extraSpace) {
+    } else if (extraSpace) {
       output += ' ';
       extraSpace = false;
     }

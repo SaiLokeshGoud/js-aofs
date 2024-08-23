@@ -38,18 +38,15 @@ for (let present = 0; present < NUMBERS.length; present++) {
 
 const categorise = (numbersArray) => {
   for (let length = 0; length < numbersArray.length; length++) {
-
     if (numbersArray[length] === numbersArray[length + 1]) {
       tempArr.push(numbersArray[length]);
-    }
-    else {
+    } else {
       tempArr.push(numbersArray[length]);
       categorisedArray.push(tempArr)
       tempArr = [];
     }
-
-    }
-    console.log(categorisedArray);
+  }
+  console.log(categorisedArray);
 
 };
 

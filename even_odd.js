@@ -25,8 +25,7 @@ const toSeparateEvenOdd = (numArray) => {
   for (let index = 0; index < numArray.length; index++) {
     if (numArray[index] % 2 === 0) {
       numbers.even.push(numArray[index]);
-    }
-    else {
+    } else {
       numbers.odd.push(numArray[index]);
     }
   }
