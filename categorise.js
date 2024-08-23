@@ -42,12 +42,11 @@ const categorise = (numbersArray) => {
       tempArr.push(numbersArray[length]);
     } else {
       tempArr.push(numbersArray[length]);
-      categorisedArray.push(tempArr)
+      categorisedArray.push(tempArr);
       tempArr = [];
     }
   }
   console.log(categorisedArray);
-
 };
 
 categorise(NUMBERS);

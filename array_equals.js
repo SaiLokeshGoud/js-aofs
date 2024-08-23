@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = [1, 2, 3];
-const ARRAY_2 = [1, 2, 3];
+const ARRAY_1 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16]]]];
+const ARRAY_2 = [1, 2, 3, [4, 5, 6, [100, 99, 44, [20, 19, 16, [10, 20], ['hello', 'app'], ['hi', [125]]]]]];
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
@@ -30,22 +30,20 @@ Output: false
 */
 
 const arraysAreEqualOrNot = (arrayA, arrayB) => {
+  if (ARRAY_1 === null && ARRAY_2 === null) {
+    return true;
+  }
+  if (ARRAY_1.length !== ARRAY_2.length || ARRAY_1 !== null || ARRAY_2 !== null) {
+    return false;
+  }
   for (let index = 0; index < arrayA.length; index++) {
-    if (ARRAY_1.length !== ARRAY_2.length) {
-      return false;
-    }
-    if (Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])) {
-      if (arraysAreEqualOrNot(arrayA[index], arrayB[index]) === false) {
+    if ((Array.isArray(arrayA[index]) && Array.isArray(arrayB[index])) ? !arraysAreEqualOrNot(arrayA[index], arrayB[index]) : arrayA[index] !== arrayB[index]) {
+      if (!arraysAreEqualOrNot(arrayA[index], arrayB[index])) {
         return false;
       }
-    } else if (arrayA[index] !== arrayB[index]) {
-      return false;
     }
   }
   return true;
 };
-let result = true;
-if (ARRAY_1 !== null && ARRAY_2 !== null) {
-  result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
-}
+let result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 console.log(result);
