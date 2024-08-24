@@ -1,6 +1,6 @@
 'use strict';
 
-const ARRAY_1 = [1, 2, 3];
+const ARRAY_1 = [, 2, 3];
 const ARRAY_2 = [1, 2, 3];
 
 /*
