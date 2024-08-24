@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = undefined;
-const ARRAY_2 = null;
+const ARRAY_1 = [1, 2, 3];
+const ARRAY_2 = [1, 2, 3];
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
