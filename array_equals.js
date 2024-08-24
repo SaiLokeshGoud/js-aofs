@@ -28,23 +28,6 @@ Example 5:
 Input: ARRAY_1=[5, 10, ['a', 'b', 'c']], ARRAY_2=[5, 10]
 Output: false
 */
-// const arraysAreEqualOrNot = (arrayA, arrayB) => {
-//   if (arrayA === null && arrayB === null) {
-//     return true;
-//   }
-//   if (arrayA === undefined || arrayB === undefined || arrayA === null || arrayB === null || arrayA.length !== arrayB.length) {
-//     return false;
-//   }
-//   for (let index = 0; index < arrayA.length; index++) {
-//     if ((Array.isArray(arrayA[index]) && Array.isArray(arrayB[index]) ? !arraysAreEqualOrNot(arrayA[index], arrayB[index]) : arrayA[index] !== arrayB[index])) {
-//       return false;
-//     }
-//   }
-//   return true;
-// };
-// const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
-// console.log(result);
-
 const arraysAreEqualOrNot = (arrayA, arrayB) => {
   if (arrayA === null && arrayB === null) {
     return true;
