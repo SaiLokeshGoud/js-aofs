@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = [1, 2, 3];
-const ARRAY_2 = [1, 2, 3];
+const ARRAY_1 = null;
+const ARRAY_2 = null;
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
@@ -45,7 +45,19 @@ Output: false
 // const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 // console.log(result);
 
-const areArraysEqual = (list1, list2) => {
-  return JSON.stringify(list1) === JSON.stringify(list2);
+const arraysAreEqualOrNot = (arrayA, arrayB) => {
+  if (arrayA === null && arrayB === null) {
+    return true;
+  }
+  if (arrayA === undefined || arrayB === undefined || arrayA === null || arrayB === null || arrayA.length !== arrayB.length) {
+    return false;
+  }
+  for (let index = 0; index < arrayA.length; index++) {
+    if ((Array.isArray(arrayA[index]) && Array.isArray(arrayB[index]) ? !arraysAreEqualOrNot(arrayA[index], arrayB[index]) : arrayA[index] !== arrayB[index])) {
+      return false;
+    }
+  }
+  return true;
 };
-console.log(areArraysEqual(ARRAY_1, ARRAY_2));
+const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
+console.log(result);
