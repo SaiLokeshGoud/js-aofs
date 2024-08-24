@@ -43,5 +43,5 @@ const arraysAreEqualOrNot = (arrayA, arrayB) => {
   }
   return true;
 };
-let result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
+const result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 console.log(result);
