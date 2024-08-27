@@ -34,8 +34,7 @@ const arraysAreEqualOrNot = (arrayA, arrayB) => {
       if (arraysAreEqualOrNot(arrayA[index], arrayB[index]) === false) {
         return false;
       }
-    }
-    else if (arrayA[index] !== arrayB[index]) {
+    } else if (arrayA[index] !== arrayB[index]) {
       return false;
     }
   }
