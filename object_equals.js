@@ -1,6 +1,6 @@
 'use strict';
 
-const OBJECT_1 = undefined;
+const OBJECT_1 = null;
 const OBJECT_2 = undefined;
 
 /*
