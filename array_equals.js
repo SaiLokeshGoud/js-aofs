@@ -41,7 +41,7 @@ const arraysAreEqualOrNot = (arrayA, arrayB) => {
   }
   return true;
 };
-let result = (ARRAY_1 === null && ARRAY_2 === null) ? true : false;
+let result = (ARRAY_1 !== null && ARRAY_2 !== null) ? true : false;
 if (ARRAY_1 != null && ARRAY_2 != null) {
   result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 }
