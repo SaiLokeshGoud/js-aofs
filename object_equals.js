@@ -1,7 +1,7 @@
 'use strict';
 
-const OBJECT_1 = {name: 'Raju', age: 21};
-const OBJECT_2 = {name: 'Ravi', age: 21};
+const OBJECT_1 = {0:1};
+const OBJECT_2 = [1];
 
 /*
 Write a function that takes two objects and returns a boolean. `true` if the objects are equal, `false` otherwise.
