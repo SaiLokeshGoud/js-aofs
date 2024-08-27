@@ -1,7 +1,7 @@
 'use strict';
 
-const ARRAY_1 = [1, 2, 3];
-const ARRAY_2 = [1, 2, 3];
+const ARRAY_1 = [];
+const ARRAY_2 = [];
 
 /*
 Write a function that takes two arrays and returns a boolean. `true` if the arrays are equal, `false` otherwise.
@@ -48,7 +48,7 @@ let result = true;
 if (!ARRAY_1 && !ARRAY_2) {
   result = ARRAY_1 === ARRAY_2;
 }
-else if (ARRAY_1.length === ARRAY_2.length) {
+else if (ARRAY_1 !== undefined && ARRAY_2 !== undefined || ARRAY_1.length === ARRAY_2.length) {
   result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 }
 console.log(result);
