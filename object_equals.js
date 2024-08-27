@@ -1,7 +1,7 @@
 'use strict';
 
-const OBJECT_1 = {name: 'Raju', age: 21};
-const OBJECT_2 = {name: 'Ravi', age: 21};
+const OBJECT_1 = {name: 'Ram'};
+const OBJECT_2 = {name: 'Ram', marks: undefined};
 
 /*
 Write a function that takes two objects and returns a boolean. `true` if the objects are equal, `false` otherwise.
@@ -30,6 +30,9 @@ Output: false
 */
 
 const compareValuesOfObjects = (objectA, objectB) => {
+  if (Object.keys(objectA).length !== Object.keys(objectB).length) {
+    return false;
+  }
   for (const key in objectA) {
     if (typeof objectA[key] === 'object' && typeof objectB[key] === 'object' && objectA[key] !== null && objectB[key] !== null) {
       if (compareValuesOfObjects(objectA[key], objectB[key]) === false) {
