@@ -43,7 +43,7 @@ const arraysAreEqualOrNot = (arrayA, arrayB) => {
 };
 
 let result = (ARRAY_1 !== null && ARRAY_2 !== null) ? false : true;
-if (ARRAY_1 != null && ARRAY_2 != null) {
+if (ARRAY_1 != null && ARRAY_2 != null && ARRAY_1.length === ARRAY_2.length) {
   result = arraysAreEqualOrNot(ARRAY_1, ARRAY_2);
 }
 console.log(result);
