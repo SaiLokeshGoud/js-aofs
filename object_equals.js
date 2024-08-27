@@ -42,8 +42,11 @@ const compareValuesOfObjects = (objectA, objectB) => {
   return true;
 };
 
-let result = (!OBJECT_1 && !OBJECT_2 ) ? true : false;
-if (OBJECT_1 !== undefined && OBJECT_2 !== undefined && OBJECT_1.length === OBJECT_2.length) {
+let result = false;
+if (!OBJECT_1 && !OBJECT_2) {
+  result = OBJECT_1 === OBJECT_2;
+}
+if (OBJECT_1 !== null && OBJECT_2 !== null && OBJECT_1.length === OBJECT_2.length) {
   result = compareValuesOfObjects(OBJECT_1, OBJECT_2);
 }
 console.log(result);
