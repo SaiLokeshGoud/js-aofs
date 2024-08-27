@@ -1,7 +1,7 @@
 'use strict';
 
-const OBJECT_1 = null;
-const OBJECT_2 = null;
+const OBJECT_1 = undefined;
+const OBJECT_2 = {};
 
 /*
 Write a function that takes two objects and returns a boolean. `true` if the objects are equal, `false` otherwise.
